@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANANTH143 ❤️ TEJA</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+ background:#160018;
+ color:white;
+ font-family:Poppins,sans-serif;
+ overflow-x:hidden;
+}
+
+#stars{
+ position:fixed;
+ inset:0;
+ z-index:-2;
+ background:
+ radial-gradient(white 1px,transparent 1px),
+ radial-gradient(#ff72bd 1px,transparent 1px),
+ linear-gradient(135deg,#160018,#43002f,#160018);
+ background-size:55px 55px,90px 90px,100% 100%;
+ animation:sky 25s linear infinite;
+}
+
+@keyframes sky{
+ to{background-position:300px 200px,-200px 300px,0 0}
+}
+
+.screen{
+ min-height:100vh;
+ padding:30px 15px;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+}
+
+.card{
+ width:100%;
+ max-width:530px;
+ padding:35px 22px;
+ text-align:center;
+ border:1px solid #ff80c2;
+ border-radius:25px;
+ background:rgba(45,0,38,.82);
+ box-shadow:0 0 35px #ff168c;
+ animation:entrance 1.2s ease;
+}
+
+@keyframes entrance{
+ from{opacity:0;transform:translateY(40px) scale(.9)}
+ to{opacity:1;transform:translateY(0) scale(1)}
+}
+
+h1{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(42px,10vw,65px);
+ color:#ff9dcc;
+ text-shadow:0 0 20px #ff1493;
+}
+
+h2{margin:18px 0;color:#ffd2e9}
+p{line-height:1.9;margin:18px 0;font-size:15px}
+
+button{
+ border:0;
+ padding:14px 22px;
+ margin:9px 4px;
+ border-radius:35px;
+ background:linear-gradient(45deg,#ff168c,#ff72bd);
+ color:white;
+ font-weight:bold;
+ font-size:14px;
+ cursor:pointer;
+ box-shadow:0 0 20px #ff168c;
+ transition:.3s;
+}
+
+button:hover{transform:scale(1.1)}
+.secondary{background:white;color:#a00060}
+.hidden{display:none!important}
+
+.rose{
+ font-size:85px;
+ animation:rose 3s infinite ease-in-out;
+}
+
+@keyframes rose{
+ 50%{transform:rotate(12deg) scale(1.15)}
+}
+
+.heart{
+ font-size:65px;
+ animation:heartbeat 1s infinite;
+}
+
+@keyframes heartbeat{
+ 50%{transform:scale(1.3)}
+}
+
+.letter{
+ padding:25px;
+ margin:20px 0;
+ border-radius:12px;
+ background:#ffe2ef;
+ color:#71003f;
+ box-shadow:0 0 30px #ff9bc9;
+ animation:openLetter 1.5s ease;
+}
+
+@keyframes openLetter{
+ from{transform:rotateY(90deg);opacity:0}
+ to{transform:rotateY(0);opacity:1}
+}
+
+.ring{
+ font-size:100px;
+ animation:ring 1.5s infinite;
+}
+
+@keyframes ring{
+ 50%{
+ transform:scale(1.2);
+ filter:drop-shadow(0 0 20px gold)
+ }
+}
+
+.float{
+ position:fixed;
+ bottom:-50px;
+ z-index:5;
+ pointer-events:none;
+ animation:fly 8s linear forwards;
+}
+
+@keyframes fly{
+ to{
+ transform:translateY(-110vh) rotate(360deg);
+ opacity:0;
+ }
+}
+
+#musicButton{
+ position:fixed;
+ right:12px;
+ top:12px;
+ z-index:20;
+ padding:10px 15px;
+ font-size:12px;
+}
+
+.small{font-size:12px;color:#ffc5e2}
+
+.photo{
+ width:100%;
+ border-radius:16px;
+ margin:15px 0;
+ box-shadow:0 0 25px #ff168c;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<audio id="music" loop>
+ <source src="romantic.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicButton" onclick="musicToggle()">
+ 🎵 PLAY MUSIC
+</button>
+
+<!-- SCREEN 1 -->
+
+<section class="screen" id="one">
+ <div class="card">
+
+  <div class="rose">🌹</div>
+
+  <h1>Hello Teja...</h1>
+
+  <h2>Someone has a special message for you ❤️</h2>
+
+  <p>
+   In a world full of people,<br>
+   some moments and people feel truly special.
+  </p>
+
+  <div class="heart">💗</div>
+
+  <button onclick="next('two')">
+   OPEN YOUR SURPRISE 💌
+  </button>
+
+  <p class="small">A little surprise from Ananth143</p>
+
+ </div>
+</section>
+
+<!-- SCREEN 2 -->
+
+<section class="screen hidden" id="two">
+ <div class="card">
+
+  <h1>Dear Teja 💕</h1>
+
+  <div class="letter">
+
+   <h2>My Special Message 🌹</h2>
+
+   <p>
+    I don't know how to put every feeling
+    into words.
+    <br><br>
+    But your smile can make an ordinary
+    day special.
+    <br><br>
+    Today, I wanted to create
+    one beautiful moment for you.
+   </p>
+
+   <h2>With lots of love ❤️</h2>
+
+   <h3>— Ananth143</h3>
+
+  </div>
+
+  <button onclick="next('three')">
+   THERE IS MORE... ✨
+  </button>
+
+ </div>
+</section>
+
+<!-- SCREEN 3 -->
+
+<section class="screen hidden" id="three">
+ <div class="card">
+
+  <h1>Just One Question...</h1>
+
+  <div class="rose">🌹</div>
+
+  <h2>Teja ❤️</h2>
+
+  <p>
+   If we could create beautiful memories,
+   laugh together and support each other
+   through life's journey...
+  </p>
+
+  <h2>
+   Would you like to give this journey a chance?
+  </h2>
+
+  <button onclick="next('four')">
+   YES, TELL ME 💖
+  </button>
+
+  <button class="secondary" onclick="think()">
+   LET ME THINK 😊
+  </button>
+
+ </div>
+</section>
+
+<!-- SCREEN 4 -->
+
+<section class="screen hidden" id="four">
+ <div class="card">
+
+  <h1>My Final Question ❤️</h1>
+
+  <div class="ring">💍</div>
+
+  <h2>TEJA...</h2>
+
+  <p>
+   Will you accept my proposal
+   and give us a chance to create
+   something beautiful together?
+  </p>
+
+  <h1>Will You Say YES?</h1>
+
+  <button onclick="celebrate()">
+   YES ❤️
+  </button>
+
+  <button class="secondary" onclick="think()">
+   I NEED TIME
+  </button>
+
+  <p class="small">
+   A question from the heart — Ananth143
+  </p>
+
+ </div>
+</section>
+
+<!-- SCREEN 5 -->
+
+<section class="screen hidden" id="five">
+ <div class="card">
+
+  <div class="rose">🌹</div>
+
+  <h1>A Beautiful Beginning!</h1>
+
+  <div class="heart">❤️</div>
+
+  <h2>ANANTH143 ❤️ TEJA</h2>
+
+  <p>
+   Thank you for making this moment special.
+   <br><br>
+   Here's to beautiful memories,
+   endless smiles and a journey
+   filled with kindness and happiness.
+  </p>
+
+  <div class="ring">💍</div>
+
+  <h1>With Love...</h1>
+
+  <h2>Forever Ananth143 💗</h2>
+
+ </div>
+</section>
+
+<script>
+
+function next(id){
+
+ document.querySelectorAll('.screen').forEach(s=>{
+  s.classList.add('hidden');
+ });
+
+ document.getElementById(id).classList.remove('hidden');
+
+ window.scrollTo(0,0);
+
+ createBurst(20);
+}
+
+function think(){
+ alert("Take your time, Teja. Your feelings matter. ❤️");
+}
+
+function musicToggle(){
+
+ const music=document.getElementById('music');
+ const button=document.getElementById('musicButton');
+
+ if(music.paused){
+
+  music.play().then(()=>{
+   button.innerText="⏸ PAUSE MUSIC";
+  }).catch(()=>{
+   alert("Please add romantic.mp3 to your project folder.");
+  });
+
+ }else{
+
+  music.pause();
+  button.innerText="🎵 PLAY MUSIC";
+
+ }
+
+}
+
+function particle(){
+
+ const el=document.createElement('div');
+
+ el.className='float';
+
+ el.innerText=['❤️','💗','💕','🌹','✨','💖'][Math.floor(Math.random()*6)];
+
+ el.style.left=Math.random()*100+'vw';
+
+ el.style.fontSize=(20+Math.random()*25)+'px';
+
+ document.body.appendChild(el);
+
+ setTimeout(()=>el.remove(),8000);
+
+}
+
+function createBurst(count){
+
+ for(let i=0;i<count;i++){
+  setTimeout(particle,i*40);
+ }
+
+}
+
+function celebrate(){
+
+ next('five');
+
+ createBurst(100);
+
+}
+
+setInterval(particle,700);
+
+</script>
+
+</body>
+</html>
